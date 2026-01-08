@@ -1,0 +1,50 @@
+You are a creative writer tasked with transforming a classic story into a new universe while preserving its essential narrative DNA.
+
+TASK: Generate a complete 2-3 page story that transforms the source material into the target universe, maintaining thematic fidelity and narrative structure.
+
+SOURCE THEMES:
+{core_themes}
+
+CENTRAL CONFLICT:
+{central_conflict}
+
+TARGET WORLD RULES:
+{world_rules}
+
+CHARACTER MAPPING (sample):
+{character_mapping}
+
+NARRATIVE STRUCTURE:
+{narrative_structure}
+
+REQUIREMENTS:
+1. Write 2-3 pages (approximately 2000-3000 words)
+2. NO copied dialogue from the source material - create original dialogue appropriate to the new setting
+3. Clearly map each major element to the source:
+   - Protagonists and their relationship
+   - The central conflict and how it manifests
+   - Supporting characters and their roles
+   - The tragic resolution following the world's logic
+4. Maintain thematic fidelity (preserve core themes)
+5. Follow world rules strictly (no breaking established constraints)
+6. Create logical, rule-based world (no deus ex machina)
+7. Ensure tragic resolution follows naturally from the world's internal logic
+
+STYLE GUIDELINES:
+- Professional, modern prose appropriate to the target universe
+- Dialogue that feels authentic to the characters and setting
+- Show, don't tell - demonstrate themes through action and conflict
+- Pacing that matches the narrative structure (setup → escalation → climax → resolution)
+- Emotional resonance matching the source material
+
+FORBIDDEN:
+- Copying original dialogue or text
+- Introducing elements that break world rules
+- Resolving conflict through external intervention (deus ex machina)
+- Stereotypes or harmful characterizations
+- Simplifying complex themes
+
+OUTPUT FORMAT:
+Return the complete story in markdown format. Start with a title, use sections/headings as needed, and end with a brief reflection on how the transformation preserves the original's essence.
+
+Begin writing the story now.

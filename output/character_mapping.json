@@ -1,0 +1,91 @@
+{
+  "Romeo \u2192 Julian Capulet": {
+    "original_role": "Young Montague, impulsive romantic",
+    "new_role": "Lead researcher at Capulet Corporation",
+    "preserved_traits": [
+      "Youthful passion",
+      "Willingness to defy authority",
+      "Quick emotional connections"
+    ],
+    "transformed_traits": [
+      "Romantic love \u2192 intellectual partnership",
+      "Sword fighting \u2192 code/research",
+      "Poetry \u2192 technical papers"
+    ]
+  },
+  "Juliet \u2192 Rhea Montague": {
+    "original_role": "Young Capulet, intelligent and decisive",
+    "new_role": "Lead researcher at Montague Neural Systems",
+    "preserved_traits": [
+      "Intelligence",
+      "Courage to act",
+      "Transformation from obedient to independent"
+    ],
+    "transformed_traits": [
+      "Arranged marriage \u2192 corporate loyalty",
+      "Balcony scene \u2192 secret research meetings",
+      "Poison \u2192 data security/prison"
+    ]
+  },
+  "Montagues \u2192 Montague Neural Systems": {
+    "original_role": "Feuding family",
+    "new_role": "Competing AI research corporation",
+    "preserved_traits": [
+      "Long-standing rivalry",
+      "Corporate/family loyalty",
+      "Pride in achievements"
+    ]
+  },
+  "Capulets \u2192 Capulet Corporation": {
+    "original_role": "Feuding family",
+    "new_role": "Competing AI research corporation",
+    "preserved_traits": [
+      "Long-standing rivalry",
+      "Corporate/family loyalty",
+      "Competitive drive"
+    ]
+  },
+  "Mercutio \u2192 Marcus": {
+    "original_role": "Romeo's loyal friend, catalyst for tragedy",
+    "new_role": "Research assistant, discovers secret collaboration",
+    "preserved_traits": [
+      "Loyalty",
+      "Serves as catalyst for escalation"
+    ],
+    "transformed_traits": [
+      "Death in duel \u2192 compromised by security",
+      "Friendship \u2192 professional collaboration"
+    ]
+  },
+  "Friar Laurence \u2192 Professor Lawrence": {
+    "original_role": "Well-meaning advisor, enables secret marriage",
+    "new_role": "Academic advisor, helps with publication",
+    "preserved_traits": [
+      "Good intentions",
+      "Attempts to help",
+      "Flawed solutions"
+    ],
+    "transformed_traits": [
+      "Secret marriage \u2192 anonymous publication",
+      "Monastery \u2192 university",
+      "Potion \u2192 legal protection"
+    ]
+  },
+  "Nurse \u2192 (Integrated into system)": {
+    "original_role": "Juliet's confidante",
+    "new_role": "System/security that enables and betrays",
+    "preserved_traits": [
+      "Enables secret communication",
+      "Ultimate betrayal through exposure"
+    ]
+  },
+  "Family Feud \u2192 Corporate Rivalry": {
+    "original_role": "Central conflict driver",
+    "new_role": "Competing companies with legal/social barriers",
+    "preserved_traits": [
+      "Creates barriers to relationship",
+      "Escalates conflict",
+      "Ultimate reconciliation"
+    ]
+  }
+}

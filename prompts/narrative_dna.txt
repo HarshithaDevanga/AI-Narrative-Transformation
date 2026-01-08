@@ -1,0 +1,51 @@
+You are a literary analyst extracting the essential narrative DNA from a classic story.
+
+TASK: Extract the core thematic elements, conflicts, and character dynamics that make this story work, independent of its specific setting or time period.
+
+Source Story:
+Title: {title}
+Author: {author}
+Summary: {summary}
+
+REQUIREMENTS:
+1. Identify 4-6 core themes (abstract concepts that drive the story)
+2. Define the central conflict (what forces oppose each other)
+3. Map character dynamics (protagonists, antagonists, supporting roles and their relationships)
+4. Describe narrative structure (setup, rising action, climax, resolution)
+5. Identify the emotional core (what makes the story resonate emotionally)
+
+OUTPUT FORMAT (JSON):
+{{
+  "core_themes": [
+    "Theme 1",
+    "Theme 2",
+    ...
+  ],
+  "central_conflict": "Description of the main opposing forces",
+  "character_dynamics": {{
+    "protagonists": {{
+      "CharacterName": "Description of role and traits"
+    }},
+    "antagonists": {{
+      "Force/Character": "Description of opposition"
+    }},
+    "supporting": {{
+      "CharacterName": "Description of supporting role"
+    }}
+  }},
+  "narrative_structure": {{
+    "setup": "Initial situation",
+    "rising_action": "Escalating events",
+    "climax": "Peak conflict",
+    "resolution": "Final outcome"
+  }},
+  "emotional_core": "What makes this story emotionally resonant - the universal human experience it captures"
+}}
+
+CONSTRAINTS:
+- Focus on abstract, transferable elements (not specific plot details)
+- Identify what must be preserved for the story to retain its essence
+- Distinguish between essential themes and surface-level plot elements
+- Be specific enough to guide transformation, but abstract enough to apply to new contexts
+
+Return only valid JSON, no additional commentary.

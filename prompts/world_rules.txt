@@ -1,0 +1,42 @@
+You are a world-building specialist defining the logical constraints and rules for a target universe.
+
+TASK: Create a coherent, internally consistent set of rules for the target universe that can accommodate the source story's themes and conflicts.
+
+Target Universe: {target_universe}
+
+Source Themes:
+{core_themes}
+
+Source Central Conflict:
+{central_conflict}
+
+REQUIREMENTS:
+1. Define the universe setting (time period, location, key characteristics)
+2. List 8-12 specific rules that govern this world (legal, social, technological, etc.)
+3. Identify constraints that must be respected (what cannot happen)
+4. Set the tone and style appropriate to this universe
+5. Ensure rules are compatible with the source conflict structure
+
+OUTPUT FORMAT (JSON):
+{{
+  "universe": "Brief description of the target universe",
+  "rules": [
+    "Rule 1 - specific constraint or law",
+    "Rule 2 - another constraint",
+    ...
+  ],
+  "constraints": [
+    "What cannot happen in this world",
+    "Limitations that must be respected"
+  ],
+  "tone": "Desired tone and style for stories in this universe"
+}}
+
+CONSTRAINTS:
+- Rules must be logically consistent with each other
+- Rules must enable the source conflict to occur naturally (no deus ex machina)
+- Avoid stereotypes or harmful tropes
+- Ensure rules create plausible barriers that cannot be easily bypassed
+- Rules should support the tragic resolution if the source story is a tragedy
+
+Return only valid JSON, no additional commentary.

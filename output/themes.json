@@ -1,0 +1,32 @@
+{
+  "core_themes": [
+    "Forbidden love across social divides",
+    "Youthful passion vs. family duty",
+    "Haste leading to tragic outcomes",
+    "Fate and miscommunication",
+    "Rebellion against oppressive traditions"
+  ],
+  "central_conflict": "Two young people from feuding families fall in love, leading to tragedy when their attempts to be together clash with family obligations and social constraints.",
+  "character_dynamics": {
+    "protagonists": {
+      "Romeo": "Impulsive, romantic, quick to fall in love, willing to defy family",
+      "Juliet": "Intelligent, decisive, brave, transforms from obedient to independent"
+    },
+    "antagonists": {
+      "Family feud": "Long-standing enmity between Montagues and Capulets",
+      "Social expectations": "Arranged marriage, family honor, social status"
+    },
+    "supporting": {
+      "Mercutio": "Loyal friend, catalyst for escalation",
+      "Friar Laurence": "Well-meaning but flawed advisor, enables secret plans",
+      "Nurse": "Maternal figure, complicit in secrecy"
+    }
+  },
+  "narrative_structure": {
+    "setup": "Feuding families, chance meeting at party",
+    "rising_action": "Secret marriage, banishment, failed communication",
+    "climax": "Double suicide after miscommunication",
+    "resolution": "Families reconcile, but too late"
+  },
+  "emotional_core": "The tragedy of love destroyed by circumstances beyond the lovers' control, with haste and miscommunication as fatal flaws."
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "publication_year": 1597,
+  "genre": "Tragedy",
+  "summary": "Two young lovers from feuding families in Verona fall in love at first sight. Despite their families' enmity, they marry in secret with the help of Friar Laurence. When Romeo is banished for killing Juliet's cousin Tybalt, and Juliet is pressured to marry another, they devise a plan: Juliet takes a sleeping potion to feign death, and Romeo will rescue her. However, miscommunication leads Romeo to believe Juliet is truly dead, and he kills himself. Juliet awakens to find Romeo dead and takes her own life. The tragedy forces their feuding families to reconcile, but too late.",
+  "key_elements": [
+    "Forbidden love",
+    "Family feud",
+    "Secret marriage",
+    "Miscommunication",
+    "Double suicide",
+    "Tragic reconciliation"
+  ],
+  "main_characters": [
+    "Romeo Montague",
+    "Juliet Capulet",
+    "Mercutio",
+    "Tybalt",
+    "Friar Laurence",
+    "Nurse",
+    "Lord Capulet",
+    "Lord Montague"
+  ],
+  "themes": [
+    "Love vs. duty",
+    "Youth vs. age",
+    "Fate vs. free will",
+    "Passion vs. reason"
+  ]
+}
